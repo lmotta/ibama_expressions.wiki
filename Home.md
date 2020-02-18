@@ -29,13 +29,14 @@
   * Example:  
   getDateLandsat('PSScene4Band_20190310_131656_0f4a.tif') -> <date: 2019-03-10>
 
+
 * getDateRapideye: Return a date.
   * Input: Name of image(rapideye format).  
   Ex.: '2227625_2012-12-26T142009_RE1_3A-NAC_14473192_171826.tif'
   * Output: The date of name.
   * Example:  
   getDateRapideye('2227625_2012-12-26T142009_RE1_3A-NAC_14473192_171826.tif') -> <date: 2012-12-26>
- 
+  
 * getDateSentinel: Return a date.
   * Input: Name of image(sentinel format).  
   Ex.: 's1a-ew-grd-hh-20141031t223708-20141031t223811-003079-003869-001.tif'
@@ -44,7 +45,7 @@
   getDateSentinel('s1a-ew-grd-hh-20141031t223708-20141031t223811-003079-003869-001.tif') -> <date: 2014-10-31>
 
 * getUTMZone: Return the UTM Zone.
-Number(Longitude zone) and character(Latitude zone).
+Number(Longitude zone) and character(Latitude zone).  
 \* [UTM Grid Zones of the World](http://www.dmap.co.uk/utmworld.htm)
   * Input: None.
   * Output: UTM Zone.
